@@ -1,7 +1,33 @@
-# Brasaland public site (photo build)
+# Brasaland — Public Restaurant Site
 
-This is the multi-page site with dish photos, the guest menu, locations, Brasa Points, allergens, the supplier application, and the table-request chat. English and Spanish switch in the header.
+Live: **[brasalandrestaurant.com](https://www.brasalandrestaurant.com)**
 
-It is the build that was published on GitHub Pages, restored from commit `2465196` (`Fix supplier form asset 404s when served from the repo root`). The repository-root build copies this folder to `dist/` so Vercel serves it at `https://www.brasalandrestaurant.com`.
+The public website for Brasaland, a grill restaurant chain with locations in Colombia and Florida. Brasaland is the company case study in my 4Geeks Academy AI Engineering program. This is a multi-page static site with:
 
-The later Vite app remains in `uis/website/` and is not what production publishes.
+- Guest menu with dish photos
+- Locations
+- Brasa Points loyalty sign-up
+- Allergen guide
+- Supplier application form
+- Table-request chat
+- English / Spanish toggle in the header
+
+Built with plain HTML, CSS and JavaScript. No framework and no build step.
+
+## Run locally
+
+```bash
+python3 -m http.server 8000
+```
+
+Open `http://localhost:8000`.
+
+## Deploy
+
+`vercel.json` maps the clean URLs (`/menu`, `/locations`, `/join`, `/brasa-points`) to their pages and serves `404.html` for anything else. Import the repo in Vercel with no build command.
+
+## History
+
+Extracted from the course monorepo ([ai-engineering-company-project-monorepo](https://github.com/Rickycastro1940/ai-engineering-company-project-monorepo), `uis/website-classic`) with its commit history kept. The Brasaland AI agents, backend and internal tools still live in the monorepo.
+
+Built by [Ricardo Chong](https://github.com/Rickycastro1940).
