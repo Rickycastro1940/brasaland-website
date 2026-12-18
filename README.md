@@ -28,6 +28,6 @@ Open `http://localhost:8000`.
 
 ## History
 
-Extracted from the course monorepo ([ai-engineering-company-project-monorepo](https://github.com/Rickycastro1940/ai-engineering-company-project-monorepo), `uis/website-classic`) with its commit history kept. The Brasaland AI agents, backend and internal tools still live in the monorepo.
+Extracted from the Brasaland AI platform repo ([brasaland-ai-platform](https://github.com/Rickycastro1940/brasaland-ai-platform), `uis/website-classic`) with its commit history kept. The Brasaland AI agents, backend and internal tools live in that repo.
 
 Built by [Ricardo Chong](https://github.com/Rickycastro1940).
